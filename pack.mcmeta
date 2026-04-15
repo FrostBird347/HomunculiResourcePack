@@ -1,0 +1,9 @@
+{
+	"pack": {
+		"description": "Rename Ghasts to Homunculi!\nVersion 1.0",
+		"pack_format": 63,
+		"supported_formats": [63, 69],
+		"min_format": 63,
+		"max_format": 69
+	}
+}
